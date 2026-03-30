@@ -1,6 +1,5 @@
 public class Main {
     public static void main(String[]args){
-        // MARK BRYAN PRIETO / ITM6M3
         SmartLight light = new SmartLight("Samsung", 50);
         light.plugin();
         light.setBrightness(120);
